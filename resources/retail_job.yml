@@ -1,0 +1,10 @@
+resources:
+  jobs:
+    retail_lakehouse_job:
+      name: retail_lakehouse_job
+
+      tasks:
+        - task_key: gold_modelling
+          notebook_task:
+            notebook_path: ../notebooks/05_gold_modeling
+            source: GIT
